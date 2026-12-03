@@ -2,7 +2,7 @@
 
 **Azure Virtual Network · Subnets · Linux Virtual Machines · Network Security Groups**
 
-🎥 **Video walkthrough:** `(https://www.loom.com/share/3bfd7b5768c8408298688de823f89fe3)`
+🎥 **Video walkthrough:** `https://www.loom.com/share/3bfd7b5768c8408298688de823f89fe3`
 
 | | |
 |---|---|
