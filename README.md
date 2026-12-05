@@ -33,26 +33,7 @@ This separation is a core pattern in production cloud environments. Keeping the 
 
 ## 🏗️ Architecture
 
-```
-                         ┌───────────┐
-                         │ Internet  │
-                         └─────┬─────┘
-                               │
-┌──────────────────────────────┼──────────────────────────────┐
-│ Azure Virtual Network        │                              │
-│                              ▼                              │
-│   ┌─────────────────────────────────────────────────────┐   │
-│   │  PUBLIC SUBNET                                      │   │
-│   │  Web Server  ·  public IP                           │   │
-│   └──────────────────────────┬──────────────────────────┘   │
-│                              │  internal traffic only       │
-│                              ▼                              │
-│   ┌─────────────────────────────────────────────────────┐   │
-│   │  PRIVATE SUBNET                                     │   │
-│   │  Database Server  ·  no public IP  ·  NSG           │   │
-│   └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-```
+![Architecture diagram](architecture.svg)
 
 **Traffic summary**
 
